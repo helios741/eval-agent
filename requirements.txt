@@ -1,3 +1,4 @@
 langfuse>=3.15.0
 openai>=1.40.0
 python-dotenv>=1.0.0
+deepeval>=2.0.0
